@@ -1,0 +1,23 @@
+{
+  "name": "@simple-monorepo/sanitizers",
+  "version": "1.0.0",
+  "description": "TypeScript sanitization utilities",
+  "main": "../../../dist/sanitizers/index.js",
+  "types": "../../../dist/sanitizers/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "tsc --watch",
+    "test": "echo \"No tests yet\"",
+    "clean": "rm -rf ../../../dist/sanitizers"
+  },
+  "keywords": [
+    "typescript",
+    "sanitizers",
+    "utils"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@simple-monorepo/validators": "workspace:*"
+  }
+}

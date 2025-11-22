@@ -20,9 +20,10 @@
   "author": "",
   "license": "MIT",
   "devDependencies": {
-    "@angular/compiler": "21.0.0",
-    "@angular/compiler-cli": "21.0.0",
-    "@angular/core": "^18.2.14",
+    "@angular/compiler": "^21.0.0",
+    "@angular/compiler-cli": "^21.0.0",
+    "@angular/core": "^21.0.0",
+    "@angular/common": "^21.0.0",
     "@changesets/cli": "^2.29.7",
     "esbuild": "0.27.0",
     "ng-packagr": "21.0.0",
