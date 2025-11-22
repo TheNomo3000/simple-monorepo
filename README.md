@@ -145,11 +145,11 @@ pnpm release
 pnpm changeset status
 ```
 
-## 3️⃣ Resumen del flujo con monorepo + pnpm
+## Workflow Summary with Monorepo + pnpm
 
-| Paso | Herramienta | Qué hace |
-|------|-------------|----------|
-| **Gestionar dependencias locales** | pnpm workspaces | Usa `workspace:*` para linkear paquetes locales |
-| **Registrar cambios** | changesets | Define qué paquetes cambian y tipo de versión |
-| **Actualizar versiones** | changesets + pnpm | Cambia automáticamente `package.json` y referencias locales |
-| **Publicar** | pnpm publish / changesets | Publica paquetes en orden correcto según dependencias |
+| Step | Tool | What it does |
+|------|------|--------------|
+| **Manage local dependencies** | pnpm workspaces | Uses `workspace:*` to link local packages |
+| **Register changes** | changesets | Defines which packages changed and version type |
+| **Update versions** | changesets + pnpm | Automatically updates `package.json` and local references |
+| **Publish** | pnpm publish / changesets | Publishes packages in correct order based on dependencies |
