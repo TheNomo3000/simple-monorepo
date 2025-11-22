@@ -1,0 +1,18 @@
+{
+  "name": "@simple-monorepo/web",
+  "version": "1.0.0",
+  "description": "Web application",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node src/index.js",
+    "build": "echo \"Build web app\"",
+    "test": "echo \"No tests yet\""
+  },
+  "dependencies": {
+    "@simple-monorepo/format": "workspace:*",
+    "@simple-monorepo/validators": "workspace:*"
+  },
+  "keywords": ["web", "app"],
+  "author": "",
+  "license": "MIT"
+}

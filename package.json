@@ -1,0 +1,30 @@
+{
+  "name": "simple-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple monorepo using pnpm workspaces",
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "clean": "rm -rf dist",
+    "changeset": "changeset",
+    "version": "changeset version",
+    "release": "pnpm build && changeset publish"
+  },
+  "keywords": [
+    "monorepo",
+    "pnpm",
+    "workspaces"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@angular/compiler": "21.0.0",
+    "@angular/compiler-cli": "21.0.0",
+    "@changesets/cli": "^2.29.7",
+    "esbuild": "0.27.0",
+    "ng-packagr": "21.0.0",
+    "typescript": "5.9.3"
+  }
+}

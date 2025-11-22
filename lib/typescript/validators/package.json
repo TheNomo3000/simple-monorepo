@@ -1,0 +1,16 @@
+{
+  "name": "@simple-monorepo/validators",
+  "version": "1.0.0",
+  "description": "TypeScript validation utilities",
+  "main": "../../../dist/validators/index.js",
+  "types": "../../../dist/validators/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "tsc --watch",
+    "test": "echo \"No tests yet\"",
+    "clean": "rm -rf ../../../dist/validators"
+  },
+  "keywords": ["typescript", "validators", "utils"],
+  "license": "MIT"
+}
